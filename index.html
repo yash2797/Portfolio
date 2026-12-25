@@ -316,8 +316,74 @@
           <h2 id="projects-title">Projects</h2>
         </div>
         <div class="project-grid">
+          <article class="project-card project-card-featured" aria-labelledby="project-media-title">
+            <div class="project-copy">
+              <p class="kicker">01</p>
+              <h3 id="project-media-title">Adaptive Media Playback &amp; Low-Latency Interactive Canvas Engine</h3>
+              <p class="project-sub">Consumer-Facing Media UX &amp; 60fps Virtualized Browsing</p>
+              <p>Architected a framework-agnostic TypeScript playback and interactive overlay engine for high-frame-rate consumer media catalogs and synchronized viewing experiences.</p>
+            </div>
+            <ul class="project-highlights" aria-label="Technical highlights">
+              <li>Deterministic playback state machine for buffering resilience and graceful degradation under unstable network conditions.</li>
+              <li>Viewport-intent speculative prefetching paired with zero-jank virtualized horizontal rails for smooth 60fps browsing.</li>
+              <li>Web Worker-offloaded telemetry aggregation and frame scheduling, backed by automated unit, integration, and visual-regression test suites and architecture documentation.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Web Workers</li>
+              <li>Media Source Extensions (MSE)</li>
+              <li>HTML5 Canvas</li>
+              <li>Vitest</li>
+              <li>Playwright</li>
+            </ul>
+          </article>
+          <article class="project-card" aria-labelledby="project-sdk-title">
+            <p class="kicker">02</p>
+            <h3 id="project-sdk-title">Composable Design-System &amp; Micro-Frontend Primitives SDK</h3>
+            <p class="project-sub">Core Platform Abstractions &amp; Multi-Squad Developer Acceleration</p>
+            <p>Designed and built a zero-runtime-overhead TypeScript UI primitive library and micro-frontend composition kit enabling product teams to ship consistent consumer features independently without bundle bloat or cascading failures.</p>
+            <ul class="project-highlights" aria-label="Technical highlights">
+              <li>Accessible, WCAG-compliant headless primitives unifying keyboard, pointer, and 10-foot spatial navigation behind strict TypeScript contract boundaries.</li>
+              <li>Isolated error-boundary fault containment so individual micro-frontend failures degrade gracefully without disrupting host views.</li>
+              <li>CI-enforced bundle and render-performance budgets alongside interactive Storybook documentation and architecture decision records (ADRs).</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Web Components</li>
+              <li>Storybook</li>
+              <li>Vite/Rollup</li>
+              <li>ARIA/WCAG</li>
+              <li>Playwright</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
+          <article class="project-card" aria-labelledby="project-telemetry-title">
+            <p class="kicker">03</p>
+            <h3 id="project-telemetry-title">Real-Time Client Telemetry, Experimentation &amp; Diagnostics Workbench</h3>
+            <p class="project-sub">Member Experience Observability &amp; Feature Rollout Platform</p>
+            <p>Built an end-to-end client observability and experimentation platform pairing a lightweight, non-blocking TypeScript instrumentation SDK with a real-time diagnostics dashboard for engineers, designers, and product partners.</p>
+            <ul class="project-highlights" aria-label="Technical highlights">
+              <li>Captures Core Web Vitals, Interaction to Next Paint (INP), render-stall attribution, and deterministic feature-flag exposures via batched sendBeacon and Web Worker pipelines.</li>
+              <li>Streams client telemetry into a Kafka and Spring Boot ingestion service backed by PostgreSQL and OpenTelemetry on AWS.</li>
+              <li>Supports instant kill-switches, automated regression alerts, and privacy-safe interaction timelines for rapid root-cause debugging.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Kafka</li>
+              <li>PostgreSQL</li>
+              <li>OpenTelemetry</li>
+              <li>Web Vitals API</li>
+              <li>AWS</li>
+            </ul>
+          </article>
           <article class="project-card">
-            <p class="kicker">01</p>
+            <p class="kicker">04</p>
             <h3>AI-Powered Customer Support Platform</h3>
             <p>Built an NLP-driven support platform that classifies intent, generates contextual responses, and provides personalized recommendations. Integrated AI capabilities with Spring Boot backends and React front ends to automate common support interactions.</p>
             <ul class="chips" aria-label="Technologies">
@@ -332,7 +398,7 @@
             </ul>
           </article>
           <article class="project-card">
-            <p class="kicker">02</p>
+            <p class="kicker">05</p>
             <h3>SAP Hybris E-Commerce Storefronts</h3>
             <p class="project-sub">B2C &amp; B2B</p>
             <p>Customized B2C and B2B storefronts on SAP Hybris for a grocery/electronics retailer and a large Australian B2B enterprise. Implemented product catalog, pricing, cart, checkout, and backend integrations in a SaaS commerce environment.</p>
